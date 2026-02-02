@@ -1,0 +1,14 @@
+C:\Users\Nicola\Desktop\escollatz\escollatz\bin\Debug\net10.0\escollatz.exe
+C:\Users\Nicola\Desktop\escollatz\escollatz\bin\Debug\net10.0\escollatz.deps.json
+C:\Users\Nicola\Desktop\escollatz\escollatz\bin\Debug\net10.0\escollatz.runtimeconfig.json
+C:\Users\Nicola\Desktop\escollatz\escollatz\bin\Debug\net10.0\escollatz.dll
+C:\Users\Nicola\Desktop\escollatz\escollatz\bin\Debug\net10.0\escollatz.pdb
+C:\Users\Nicola\Desktop\escollatz\escollatz\obj\Debug\net10.0\escollatz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nicola\Desktop\escollatz\escollatz\obj\Debug\net10.0\escollatz.AssemblyInfoInputs.cache
+C:\Users\Nicola\Desktop\escollatz\escollatz\obj\Debug\net10.0\escollatz.AssemblyInfo.cs
+C:\Users\Nicola\Desktop\escollatz\escollatz\obj\Debug\net10.0\escollatz.csproj.CoreCompileInputs.cache
+C:\Users\Nicola\Desktop\escollatz\escollatz\obj\Debug\net10.0\escollatz.dll
+C:\Users\Nicola\Desktop\escollatz\escollatz\obj\Debug\net10.0\refint\escollatz.dll
+C:\Users\Nicola\Desktop\escollatz\escollatz\obj\Debug\net10.0\escollatz.pdb
+C:\Users\Nicola\Desktop\escollatz\escollatz\obj\Debug\net10.0\escollatz.genruntimeconfig.cache
+C:\Users\Nicola\Desktop\escollatz\escollatz\obj\Debug\net10.0\ref\escollatz.dll
